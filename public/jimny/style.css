@@ -28,3 +28,16 @@ footer .order-actions .button {padding:8px 16px; font-size:14px}
   }
   .style-section .order-actions {margin-top:32px}
 }
+
+.price{container-type:inline-size}
+.price>div{gap:.25em;font-size:clamp(20px,9.5cqi,46px)}
+.price strong{font-size:1em}
+.price strong b{margin-left:.12em}
+.price b{font:700 .46em/1 'Noto Sans JP',sans-serif}
+.price small{display:block;margin-top:6px}
+@media(min-width:768px) {
+  .style-heading{container-type:inline-size}
+  .style-heading h3{font-size:min(3cqi,44px)}
+  .style-heading h2{font-size:min(10cqi,104px)}
+  .style-price{width:36%}
+}
